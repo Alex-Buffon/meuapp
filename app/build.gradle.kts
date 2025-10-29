@@ -53,7 +53,7 @@ dependencies {
     // Coil para carregamento de imagens em Compose
     implementation("io.coil-kt:coil-compose:2.4.0")
     // Lottie para animações vetoriais (empty state, loading)
-    implementation("com.airbnb.android:lottie-compose:6.0.0")
+    implementation("com.airbnb.android:lottie-compose:6.7.0")
     // Accompanist Placeholder (shimmer) para placeholders animados
     implementation("com.google.accompanist:accompanist-placeholder-material:0.30.1")
     // Accompanist Pager para o carousel/banner
