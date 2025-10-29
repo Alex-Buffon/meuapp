@@ -1,0 +1,48 @@
+name: Feature Request
+description: Sugerir uma nova funcionalidade
+title: "[FEATURE]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por sugerir uma melhoria! 🚀
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema
+      description: Qual problema esta funcionalidade resolveria?
+      placeholder: Seria útil se o app...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solução Proposta
+      description: Como você imagina esta funcionalidade?
+      placeholder: O app poderia...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas Consideradas
+      description: Você pensou em outras soluções?
+      placeholder: Outra opção seria...
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Informações Adicionais
+      description: Contexto adicional, mockups, exemplos, etc.
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Você gostaria de contribuir?
+      options:
+        - label: Estou disposto a implementar esta funcionalidade
+

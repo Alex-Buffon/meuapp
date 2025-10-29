@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Dúvidas e Discussões
+    url: https://github.com/SEU_USUARIO/caxias-tem-turismo/discussions
+    about: Para perguntas gerais, use Discussions
+
+  - name: 📱 Redes Sociais
+    url: https://www.instagram.com/caxiastemturismo
+    about: Siga-nos no Instagram para novidades
+
+  - name: 🌐 Website
+    url: https://www.caxiastemturismo.com.br
+    about: Visite nosso site oficial
+

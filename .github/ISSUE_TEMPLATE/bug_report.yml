@@ -1,0 +1,86 @@
+name: Bug Report
+description: Reportar um bug no app
+title: "[BUG]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar um bug! Por favor, preencha as informações abaixo.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição do Bug
+      description: Descreva claramente o que aconteceu
+      placeholder: O app fecha quando...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para Reproduzir
+      description: Como reproduzir o problema?
+      placeholder: |
+        1. Abra o app
+        2. Clique em '...'
+        3. Veja o erro
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento Esperado
+      description: O que deveria acontecer?
+      placeholder: O app deveria...
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportamento Atual
+      description: O que está acontecendo?
+      placeholder: Em vez disso, o app...
+    validations:
+      required: true
+
+  - type: input
+    id: android-version
+    attributes:
+      label: Versão do Android
+      placeholder: "Ex: Android 13"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Dispositivo
+      placeholder: "Ex: Samsung Galaxy S21"
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: Versão do App
+      placeholder: "Ex: 1.0.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Adicione capturas de tela se possível
+      placeholder: Arraste e solte imagens aqui
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Informações Adicionais
+      description: Qualquer outra informação relevante
+
