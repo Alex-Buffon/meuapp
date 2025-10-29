@@ -55,10 +55,10 @@ dependencies {
     // Lottie para animações vetoriais (empty state, loading)
     implementation("com.airbnb.android:lottie-compose:6.0.0")
     // Accompanist Placeholder (shimmer) para placeholders animados
-    implementation("com.google.accompanist:accompanist-placeholder-material:0.30.1")
+    implementation("com.google.accompanist:accompanist-placeholder-material:0.36.0")
     // Accompanist Pager para o carousel/banner
-    implementation("com.google.accompanist:accompanist-pager:0.30.1")
-    implementation("com.google.accompanist:accompanist-pager-indicators:0.30.1")
+    implementation("com.google.accompanist:accompanist-pager:0.36.0")
+    implementation("com.google.accompanist:accompanist-pager-indicators:0.36.0")
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
