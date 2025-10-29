@@ -51,7 +51,7 @@ dependencies {
     implementation("androidx.navigation:navigation-compose:2.7.7")
     implementation("androidx.compose.material:material-icons-extended:1.6.7") // Adicionado
     // Coil para carregamento de imagens em Compose
-    implementation("io.coil-kt:coil-compose:2.4.0")
+    implementation("io.coil-kt:coil-compose:2.7.0")
     // Lottie para animações vetoriais (empty state, loading)
     implementation("com.airbnb.android:lottie-compose:6.0.0")
     // Accompanist Placeholder (shimmer) para placeholders animados
